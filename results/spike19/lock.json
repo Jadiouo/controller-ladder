@@ -1,0 +1,7 @@
+{
+ "card_head": "## v11",
+ "card_sha256": "faa7ff4919cbf9ca6c6b5838ca3a1a3e444764ccaf6819a1640d0a27d0057fee",
+ "inputs_sha256": "620ea2165e72f67b1807f0d3e5188be6e4c8eed54229484bcf098c893d127390",
+ "n_files": 185,
+ "note": "SHA-256 values recorded before the formal run: of the rule card and of the listing of the input files in the author's private repository. Neither the card nor that listing is part of this repository."
+}

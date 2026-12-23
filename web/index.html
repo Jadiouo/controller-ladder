@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estimate better, or check more before acting? | Hao-Ting Ho</title>
+<meta name="description" content="A simulated robot arm whips a chain at a target without knowing the chain's physics. A series of progressively fairer comparisons, the last of which took back the first conclusion.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<nav class="top" aria-label="sections">
+  <a href="#story">The story</a><a href="#holds">What holds</a><a href="#limits">Limits</a><a href="#tasks">Seven tasks</a><a href="#demo">Demo</a>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <p class="eyebrow">Robot control in simulation &middot; a project by Hao-Ting Ho</p>
+  <h1>Estimate better, or check more before acting?</h1>
+  <p class="lead">A robot arm has to whip a chain onto a target without knowing the chain's physics. Trying each candidate swing on
+  several slightly different models before picking one, instead of once on a single model, added <strong>about 11 hits per 100
+  attempts</strong>. My first conclusion, that this is worth more than a better estimate of the physics, did not survive a fairer,
+  after-the-fact comparison.</p>
+
+  <div class="duo">
+    <figure>
+      <video class="autoclip" src="media/whip_success.mp4" poster="media/whip_success.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Simulated arm whips a chain and the tip hits the green target"></video>
+      <figcaption><span class="mark ok">Hit</span> The planner's idea of the chain matches the real one.</figcaption>
+    </figure>
+    <figure>
+      <video class="autoclip" src="media/whip_failure.mp4" poster="media/whip_failure.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Same setup with a shorter chain than the planner assumes; the tip misses the target"></video>
+      <figcaption><span class="mark miss">Miss</span> Same setup, but the chain is 10% shorter than the planner assumes.</figcaption>
+    </figure>
+  </div>
+  <p class="small">The clips illustrate the task with the platform's classical controller in MuJoCo. They do not show the scoring methods compared below.</p>
+
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/Jadiouo/controller-ladder/blob/main/paper/report.pdf">Paper (PDF)</a>
+    <a class="btn" href="https://github.com/Jadiouo/controller-ladder">Code</a>
+    <a class="btn" href="arena/?task=whip">Try the browser demo</a>
+  </div>
+</header>
+
+<section id="story">
+  <h2>The story in four steps</h2>
+  <p class="small">pp = percentage points of success. Brackets are confidence intervals (95% unless marked). &ldquo;Post hoc&rdquo; means
+  the analysis was chosen after seeing the data.</p>
+
+  <ol class="story">
+    <li>
+      <h3>The question</h3>
+      <p>The chain has 13 unknown physical parameters. The arm first wiggles briefly, estimates them from what it felt, imagines some
+      candidate swings and picks one. Not knowing the parameters costs this planner about 22 pp: 84.8% success with the true values,
+      62.5% with fitted ones (one planning, one model; post hoc).</p>
+      <ol class="flow" aria-label="Planner pipeline">
+        <li>Probe</li><li class="a">Estimate the chain</li><li>Propose swings</li><li class="b">Score each swing</li><li>Execute one</li>
+      </ol>
+      <p>There are two places to improve: <span class="key a">(a)</span> swap the classical fit for a learned neural-network estimator,
+      or <span class="key b">(b)</span> keep the classical fit and score each swing on several models instead of one
+      (<em>multi-model scoring</em>). Which buys more?</p>
+    </li>
+
+    <li>
+      <h3>A first answer</h3>
+      <p>In a confirmation run of 800 episodes, with the decision rule written down in advance, the classical fit with multi-model
+      scoring beat the learned estimator with single-model scoring by <span class="num">+5.8 pp [1.8, 9.9]</span>. The rule was met.</p>
+    </li>
+
+    <li>
+      <h3>Level the planning</h3>
+      <p>The comparison was not fair: the multi-model side had also planned three extra times and had three extra candidates to choose
+      from. Matching those afterwards on the same episodes, the two could no longer be told apart
+      (&minus;1.2 [&minus;5.2, 2.9] with 8 candidates each, &minus;0.4 [&minus;4.2, 3.5] with 11; post hoc).</p>
+      <p>So I designed a new experiment: both sides plan four times, each gets 11 candidates, scoring uses the same fine time step as the
+      simulated arm and chain, and the rules were fixed before running 2,000 new episodes. The result held:
+      changing the scoring was worth <span class="num">+5.0 pp [1.7, 8.3]</span> more than changing the estimator (99% interval), with 4 simulations per swing against 1.</p>
+    </li>
+
+    <li class="turn">
+      <h3>Level the simulations: the conclusion falls</h3>
+      <p>One imbalance remained. Multi-model scoring simulates every candidate swing <strong>4 times</strong>; single-model scoring
+      simulates it <strong>once</strong>. The same experiment had also recorded the learned side simulating each candidate 4 times, on
+      its one model with added noise. That reached 80.7%, against 78.3% for the classical fit with multi-model scoring
+      (&minus;2.4 pp [&minus;4.9, 0.0] for classical minus learned, post hoc).</p>
+
+      <figure class="chart">
+        <figcaption>Success on the same 2,000 episodes (four plannings, 11 candidates)</figcaption>
+        <ul class="bars">
+          <li><span class="lab">Classical fit, one model<small>1 simulation per swing</small></span><span class="track"><i style="width:65.9%"></i></span><span class="val">65.9%</span></li>
+          <li><span class="lab">Learned estimate, one model<small>1 simulation per swing</small></span><span class="track"><i style="width:73.3%"></i></span><span class="val">73.3%</span></li>
+          <li class="fit"><span class="lab">Classical fit, multi-model<small>4 simulations per swing</small></span><span class="track"><i style="width:78.3%"></i></span><span class="val">78.3%</span></li>
+          <li class="learn"><span class="lab">Learned estimate, one model + noise<small>4 simulations per swing</small></span><span class="track"><i style="width:80.7%"></i></span><span class="val">80.7%</span></li>
+          <li><span class="lab">Learned estimate, multi-model<small>4 simulations per swing</small></span><span class="track"><i style="width:82.6%"></i></span><span class="val">82.6%</span></li>
+        </ul>
+      </figure>
+
+      <p>With the simulation counts matched this way, &ldquo;change how you score, not how you estimate&rdquo; no longer holds. The
+      +5.0 pp compared a new estimator against a new scoring rule <em>plus three extra simulations per swing</em>. It also needed
+      enough planning: with only the first planning's eight candidates, the same difference is +1.5 [&minus;1.2, 4.2] (post hoc).</p>
+      <p class="more">Details: <a href="https://github.com/Jadiouo/controller-ladder/blob/main/paper/report.pdf">the technical report</a></p>
+    </li>
+  </ol>
+</section>
+
+<section id="holds">
+  <h2>What holds</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Checking each swing more than once pays</h3>
+      <p>Multi-model scoring (4 simulations) beat single-model scoring (1) on the same candidates by
+      <span class="num">+10.8 pp [9.3, 12.4]</span>, fixed in advance. Simply adding noise to one model, also 4 simulations, helped on
+      the classical and the learned side too.</p>
+    </article>
+    <article class="card">
+      <h3>A good estimator still matters</h3>
+      <p>With single-model scoring, the learned estimator succeeded 73.3% of the time against 65.9% for the classical fit:
+      <span class="num">+7.4 pp [4.7, 10.2]</span> (post hoc).</p>
+    </article>
+    <article class="card">
+      <h3>The gain can arrive by two routes</h3>
+      <p>The planner must guess both where the chain is when the swing starts and which physical values to simulate the swing with. Letting the scoring models differ
+      in only one of the two still recovered at least half of the multi-model gain, for either one (tests fixed in advance).</p>
+    </article>
+  </div>
+</section>
+
+<section id="limits">
+  <h2>What this does not show</h2>
+  <ul class="limits">
+    <li><strong>One simulated task.</strong> No hardware and no second task. I made the whip harder, with noise, friction and mass
+    variation of my own choosing, until there was room to improve.</li>
+    <li><strong>One set of trained networks.</strong> The intervals do not cover how much a retrained estimator would differ.</li>
+    <li><strong>No mechanism.</strong> Knowing the two routes is not knowing why they work, and I did not measure whether the chosen
+    swings tolerate disturbances better.</li>
+    <li><strong>No general ranking.</strong> It does not show that scoring beats estimating, or that learned methods beat classical
+    ones. The two sides were also not matched in compute or training data.</li>
+  </ul>
+  <p>What I take from it: a comparison is only as fair as the resources it holds equal.</p>
+</section>
+
+<section id="tasks">
+  <h2>Seven tasks, one arena</h2>
+  <p>The whip is one of seven robot-arm tasks built on a shared MuJoCo platform, so that controllers can be compared the same way:
+  classical control, system identification, learned estimators and reinforcement-learning comparisons. The study above uses only the
+  whip. These are the other six.</p>
+  <div class="grid">
+    <article class="task">
+      <video src="media/tracking.mp4" poster="media/tracking.jpg" muted loop playsinline controls preload="none" aria-label="Two arms drawing the same figure"></video>
+      <h3><a href="arena/?task=tracking">Figure tracking</a></h3>
+      <p>Draw a letter or shape with the tool tip. Left: PID. Right: computed torque with LQR.</p>
+    </article>
+    <article class="task">
+      <video src="media/pole_balance.mp4" poster="media/pole_balance.jpg" muted loop playsinline controls preload="none" aria-label="Two arms balancing a pole on the tip"></video>
+      <h3><a href="arena/?task=pole_balance">Pole balancing</a></h3>
+      <p>Keep a free-hinged pole upright on the tip. Left: PID. Right: LQR-based.</p>
+    </article>
+    <article class="task">
+      <video src="media/push_t_success.mp4" poster="media/push_t_success.jpg" muted loop playsinline controls preload="none" aria-label="Arm pushing a T-shaped block"></video>
+      <h3><a href="arena/?task=push_t">Push-T</a></h3>
+      <p>Push a T-shaped block onto a goal pose.</p>
+      <p class="alt"><a class="swap" href="media/push_t_failure.mp4" data-src="media/push_t_failure.mp4" data-poster="media/push_t_failure.jpg">Failure: 30 ms sensor delay</a></p>
+    </article>
+    <article class="task">
+      <video src="media/juggling.mp4" poster="media/juggling.jpg" muted loop playsinline controls preload="none" aria-label="Arm bouncing a ball on a racket"></video>
+      <h3><a href="arena/?task=juggling">Racket juggling</a></h3>
+      <p>Keep a ball bouncing on a flat racket.</p>
+    </article>
+    <article class="task">
+      <video src="media/catch_success.mp4" poster="media/catch_success.jpg" muted loop playsinline controls preload="none" aria-label="Arm catching a thrown ball in a basket"></video>
+      <h3><a href="arena/?task=catch">Catching</a></h3>
+      <p>Catch a thrown ball in a shallow basket and keep it there.</p>
+      <p class="alt"><a class="swap" href="media/catch_failure.mp4" data-src="media/catch_failure.mp4" data-poster="media/catch_failure.jpg">Failure: ball seen 10 ms late</a></p>
+    </article>
+    <article class="task">
+      <video src="media/toss_success.mp4" poster="media/toss_success.jpg" muted loop playsinline controls preload="none" aria-label="Arm throwing an object into a basket"></video>
+      <h3><a href="arena/?task=toss">Tossing</a></h3>
+      <p>Throw an object into a basket, sometimes beyond the arm's reach.</p>
+      <p class="alt"><a class="swap" href="media/toss_failure.mp4" data-src="media/toss_failure.mp4" data-poster="media/toss_failure.jpg">Failure: released 40 ms late</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="demo">
+  <h2>Try it in your browser</h2>
+  <p>All seven tasks run in the page with MuJoCo compiled to WebAssembly. Pick a task, tune the classical controller, inject a model
+  error or delay, and disturb things with your mouse. The demo runs classical controllers only; its whip swings are planned in advance
+  and it does not rerun the study. It was compared with the Python version (<a href="arena/VALIDATION.md">validation notes</a>).</p>
+  <div class="cta">
+    <a class="btn primary" href="arena/">Open the demo</a>
+    <a class="btn" href="https://github.com/Jadiouo/controller-ladder/blob/main/paper/report.pdf">Read the paper</a>
+    <a class="btn" href="https://github.com/Jadiouo/controller-ladder">Browse the code</a>
+  </div>
+</section>
+
+<footer class="small">
+  <p>Hao-Ting Ho. Everything here is simulation; the numbers are those reported in the paper. The browser demo bundles MuJoCo WASM and
+  three.js, so it needs no external service.</p>
+  <p><strong>Use of AI tools.</strong> The research question, the choice of tasks, every direction change and every decision recorded in the
+  hypothesis cards were made by the author. Most of the code, the execution of the experiments, the statistical analysis and the drafting
+  were carried out by AI agents (Anthropic's Claude models, used through Claude Code) working under the author's direction; internal reviews
+  of the drafts were also simulated with AI agents. The author checked the results and takes full responsibility for the content.</p>
+</footer>
+</main>
+<script>
+// Toggle between the nominal clip and the failure clip; without JS the link opens the failure video.
+document.querySelectorAll("a.swap").forEach(function (link) {
+  var video = link.closest(".task").querySelector("video");
+  var ok = { src: video.getAttribute("src"), poster: video.getAttribute("poster") };
+  var label = link.textContent, failing = false;
+  link.setAttribute("role", "button");
+  link.addEventListener("click", function (e) {
+    e.preventDefault();
+    failing = !failing;
+    video.poster = failing ? link.dataset.poster : ok.poster;
+    video.src = failing ? link.dataset.src : ok.src;
+    link.textContent = failing ? "Back to the normal run" : label;
+    link.setAttribute("aria-pressed", String(failing));
+    video.play().catch(function () {});
+  });
+});
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll("video.autoclip").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); });
+}
+</script>
+</body>
+</html>

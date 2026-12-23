@@ -1,0 +1,977 @@
+{
+ "cache": {
+  "ref old cfg @dt/4 (not used in the search)|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "ref old cfg @dt/4 (not used in the search)",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.78,
+   "min_dist": 0.07755499614885006,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 188.95763993263245
+  },
+  "base|[\"adapt3\", {\"T\": 0.4, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"soft_l1\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "base",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.4,
+     "amp": 0.6,
+     "loss": "soft_l1",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.64,
+   "min_dist": 0.10213610134839048,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 131.96320128440857
+  },
+  "A T=0.2 amp=0.6|[\"adapt3\", {\"T\": 0.2, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"soft_l1\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "A T=0.2 amp=0.6",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.2,
+     "amp": 0.6,
+     "loss": "soft_l1",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.64,
+   "min_dist": 0.10242204686213344,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 108.16406679153442,
+   "cfg": {
+    "pm": "full",
+    "T": 0.2,
+    "amp": 0.6,
+    "loss": "soft_l1",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 1.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "A T=0.4 amp=1.0|[\"adapt3\", {\"T\": 0.4, \"amp\": 1.0, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"soft_l1\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "A T=0.4 amp=1.0",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.4,
+     "amp": 1.0,
+     "loss": "soft_l1",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.62,
+   "min_dist": 0.11830676706645406,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 153.94001460075378,
+   "cfg": {
+    "pm": "full",
+    "T": 0.4,
+    "amp": 1.0,
+    "loss": "soft_l1",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 1.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "A T=0.6 amp=0.6|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"soft_l1\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "A T=0.6 amp=0.6",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "soft_l1",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.66,
+   "min_dist": 0.10215663366305018,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 175.5159363746643,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "soft_l1",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 1.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "A T=0.6 amp=1.0|[\"adapt3\", {\"T\": 0.6, \"amp\": 1.0, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"soft_l1\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "A T=0.6 amp=1.0",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 1.0,
+     "loss": "soft_l1",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.62,
+   "min_dist": 0.09679069710535432,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 214.8659086227417,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 1.0,
+    "loss": "soft_l1",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 1.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "B linear|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "B linear",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.78,
+   "min_dist": 0.07755499614885006,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 1.9876325130462646,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 1.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "B soft_l1 fs=3|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 3.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "B soft_l1 fs=3",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 3.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.78,
+   "min_dist": 0.07755499614885006,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 152.9248330593109,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 3.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 1.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "C sq=.003 sv=.03|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.003, \"sv\": 0.03}]": {
+   "name": "C sq=.003 sv=.03",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.003,
+     "sv": 0.03,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.54,
+   "min_dist": 0.13299380750975148,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 207.9971079826355,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.003,
+    "sv": 0.03,
+    "preg": 1.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "C sq=.03 sv=.3|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 1.0, \"sq\": 0.03, \"sv\": 0.3}]": {
+   "name": "C sq=.03 sv=.3",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.03,
+     "sv": 0.3,
+     "preg": 1.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.72,
+   "min_dist": 0.08452183438479154,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 163.27566742897034,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.03,
+    "sv": 0.3,
+    "preg": 1.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "D preg=0.3|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 0.3, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "D preg=0.3",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 0.3,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.72,
+   "min_dist": 0.0915652444178459,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 216.60973238945007,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 0.3,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "D preg=3|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 3.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "D preg=3",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 3.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.78,
+   "min_dist": 0.07744094567732797,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 166.58174467086792,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 3.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "D fr_sd=0.5|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 0.5, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 3.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "D fr_sd=0.5",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 3.0,
+     "g_sd": 0.0,
+     "fr_sd": 0.5,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.66,
+   "min_dist": 0.10064830382516086,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 159.25578379631042,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 3.0,
+    "g_sd": 0.0,
+    "fr_sd": 0.5,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "D fr_sd=0 (free friction)|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 0.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 3.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "D fr_sd=0 (free friction)",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 3.0,
+     "g_sd": 0.0,
+     "fr_sd": 0.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.7,
+   "min_dist": 0.08780414067067502,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 224.9710111618042,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 3.0,
+    "g_sd": 0.0,
+    "fr_sd": 0.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "E ngrid=9 nstart=6 nfev=50|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 50, \"ngrid\": 9, \"nstart\": 6, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 3.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "E ngrid=9 nstart=6 nfev=50",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 3.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 9,
+     "nstart": 6,
+     "nfev": 50
+    }
+   ],
+   "succ": 0.66,
+   "min_dist": 0.09960768526076812,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 246.49252367019653,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 3.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 9,
+    "nstart": 6,
+    "nfev": 50
+   }
+  },
+  "F T/2|[\"adapt3\", {\"T\": 0.45, \"amp\": 0.6, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 3.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "F T/2",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.45,
+     "amp": 0.6,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 3.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.62,
+   "min_dist": 0.0980620124967095,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 149.72530579566956,
+   "cfg": {
+    "pm": "full",
+    "T": 0.45,
+    "amp": 0.6,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 3.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  },
+  "F amp x1.5|[\"adapt3\", {\"T\": 0.6, \"amp\": 0.8999999999999999, \"f_scale\": 1.0, \"fr_sd\": 1.0, \"g_sd\": 0.0, \"loss\": \"linear\", \"nfev\": 30, \"ngrid\": 7, \"nstart\": 4, \"pm\": \"full\", \"prefixes\": [0.5, 0.75, 1.0], \"preg\": 3.0, \"sq\": 0.01, \"sv\": 0.1}]": {
+   "name": "F amp x1.5",
+   "spec": [
+    "adapt3",
+    {
+     "pm": "full",
+     "T": 0.6,
+     "amp": 0.8999999999999999,
+     "loss": "linear",
+     "f_scale": 1.0,
+     "sq": 0.01,
+     "sv": 0.1,
+     "preg": 3.0,
+     "g_sd": 0.0,
+     "fr_sd": 1.0,
+     "prefixes": [
+      0.5,
+      0.75,
+      1.0
+     ],
+     "ngrid": 7,
+     "nstart": 4,
+     "nfev": 30
+    }
+   ],
+   "succ": 0.52,
+   "min_dist": 0.11257685213272946,
+   "inst": 0.0,
+   "diverged": 0.0,
+   "wall_s": 204.2104434967041,
+   "cfg": {
+    "pm": "full",
+    "T": 0.6,
+    "amp": 0.8999999999999999,
+    "loss": "linear",
+    "f_scale": 1.0,
+    "sq": 0.01,
+    "sv": 0.1,
+    "preg": 3.0,
+    "g_sd": 0.0,
+    "fr_sd": 1.0,
+    "prefixes": [
+     0.5,
+     0.75,
+     1.0
+    ],
+    "ngrid": 7,
+    "nstart": 4,
+    "nfev": 30
+   }
+  }
+ },
+ "log": [
+  {
+   "name": "ref old cfg @dt/4 (not used in the search)",
+   "succ": 0.78,
+   "min_dist": 0.07755499614885006,
+   "episodes_so_far": 50,
+   "wall_s": 188.95763993263245
+  },
+  {
+   "name": "base",
+   "succ": 0.64,
+   "min_dist": 0.10213610134839048,
+   "episodes_so_far": 100,
+   "wall_s": 131.96320128440857
+  },
+  {
+   "name": "A T=0.2 amp=0.6",
+   "succ": 0.64,
+   "min_dist": 0.10242204686213344,
+   "episodes_so_far": 150,
+   "wall_s": 108.16406679153442
+  },
+  {
+   "name": "A T=0.4 amp=1.0",
+   "succ": 0.62,
+   "min_dist": 0.11830676706645406,
+   "episodes_so_far": 200,
+   "wall_s": 153.94001460075378
+  },
+  {
+   "name": "A T=0.6 amp=0.6",
+   "succ": 0.66,
+   "min_dist": 0.10215663366305018,
+   "episodes_so_far": 250,
+   "wall_s": 175.5159363746643
+  },
+  {
+   "name": "A T=0.6 amp=1.0",
+   "succ": 0.62,
+   "min_dist": 0.09679069710535432,
+   "episodes_so_far": 300,
+   "wall_s": 214.8659086227417
+  },
+  {
+   "name": "B linear",
+   "succ": 0.78,
+   "min_dist": 0.07755499614885006,
+   "episodes_so_far": 350,
+   "wall_s": 1.9876325130462646
+  },
+  {
+   "name": "B soft_l1 fs=3",
+   "succ": 0.78,
+   "min_dist": 0.07755499614885006,
+   "episodes_so_far": 400,
+   "wall_s": 152.9248330593109
+  },
+  {
+   "name": "C sq=.003 sv=.03",
+   "succ": 0.54,
+   "min_dist": 0.13299380750975148,
+   "episodes_so_far": 450,
+   "wall_s": 207.9971079826355
+  },
+  {
+   "name": "C sq=.03 sv=.3",
+   "succ": 0.72,
+   "min_dist": 0.08452183438479154,
+   "episodes_so_far": 500,
+   "wall_s": 163.27566742897034
+  },
+  {
+   "name": "D preg=0.3",
+   "succ": 0.72,
+   "min_dist": 0.0915652444178459,
+   "episodes_so_far": 550,
+   "wall_s": 216.60973238945007
+  },
+  {
+   "name": "D preg=3",
+   "succ": 0.78,
+   "min_dist": 0.07744094567732797,
+   "episodes_so_far": 600,
+   "wall_s": 166.58174467086792
+  },
+  {
+   "name": "D fr_sd=0.5",
+   "succ": 0.66,
+   "min_dist": 0.10064830382516086,
+   "episodes_so_far": 650,
+   "wall_s": 159.25578379631042
+  },
+  {
+   "name": "D fr_sd=0 (free friction)",
+   "succ": 0.7,
+   "min_dist": 0.08780414067067502,
+   "episodes_so_far": 700,
+   "wall_s": 224.9710111618042
+  },
+  {
+   "name": "E ngrid=9 nstart=6 nfev=50",
+   "succ": 0.66,
+   "min_dist": 0.09960768526076812,
+   "episodes_so_far": 750,
+   "wall_s": 246.49252367019653
+  },
+  {
+   "name": "F T/2",
+   "succ": 0.62,
+   "min_dist": 0.0980620124967095,
+   "episodes_so_far": 800,
+   "wall_s": 149.72530579566956
+  },
+  {
+   "name": "F amp x1.5",
+   "succ": 0.52,
+   "min_dist": 0.11257685213272946,
+   "episodes_so_far": 850,
+   "wall_s": 204.2104434967041
+  }
+ ],
+ "episodes": 850,
+ "wall": 2867.4516360759735,
+ "cpu_s": 0.0,
+ "subf": 4,
+ "chosen": {
+  "pm": "full",
+  "T": 0.6,
+  "amp": 0.6,
+  "loss": "linear",
+  "f_scale": 1.0,
+  "sq": 0.01,
+  "sv": 0.1,
+  "preg": 3.0,
+  "g_sd": 0.0,
+  "fr_sd": 1.0,
+  "prefixes": [
+   0.5,
+   0.75,
+   1.0
+  ],
+  "ngrid": 7,
+  "nstart": 4,
+  "nfev": 30
+ },
+ "chosen_cal": 0.78
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or the benchmark, please cite it as below."
+title: "Splitting the Credit Between Estimation and Scoring: A Case Study on a Simulated Whip"
+version: 0.1.0
+date-released: 2026-12-23
+repository-code: "https://github.com/Jadiouo/controller-ladder"
+url: "https://jadiouo.github.io/controller-ladder/"
+license: MIT
+authors:
+  - family-names: "Ho"
+    given-names: "Hao-Ting"
+    affiliation: "Department of Electrical Engineering, Tunghai University"

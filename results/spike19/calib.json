@@ -1,0 +1,59 @@
+{
+ "cfg_r0_dt4": {
+  "pm": "full",
+  "T": 0.6,
+  "amp": 0.6,
+  "loss": "linear",
+  "f_scale": 1.0,
+  "sq": 0.01,
+  "sv": 0.1,
+  "preg": 3.0,
+  "g_sd": 0.0,
+  "fr_sd": 1.0,
+  "prefixes": [
+   0.5,
+   0.75,
+   1.0
+  ],
+  "ngrid": 7,
+  "nstart": 4,
+  "nfev": 30
+ },
+ "cfg_r0_dt2_old": {
+  "pm": "full",
+  "T": 0.6,
+  "amp": 0.6,
+  "loss": "linear",
+  "f_scale": 1.0,
+  "sq": 0.01,
+  "sv": 0.1,
+  "preg": 1.0,
+  "g_sd": 0.0,
+  "fr_sd": 1.0,
+  "prefixes": [
+   0.5,
+   0.75,
+   1.0
+  ],
+  "ngrid": 7,
+  "nstart": 4,
+  "nfev": 30
+ },
+ "tune": {
+  "file": "results/spike19/tune_full_dt4.json",
+  "sha256": "64c1c0c97195779aea1ae58cb510ba385d4d09bf0b76921f24cd948228e7d511",
+  "episodes": 850,
+  "wall_s": 2867.4516360759735,
+  "chosen_cal": 0.78,
+  "old_cfg_at_dt4_cal": 0.78,
+  "subf": 4
+ },
+ "sigma_C": 0.038727580795152206,
+ "sigma_C2": 0.3977903763142937,
+ "sigma_source": "results/spike17a/calib.json (sha256 b9d7ab68c750e6b61a64788407e238dd936855979a32ba10cdcb26caf2387867)",
+ "agg_FM": "hit06",
+ "agg_LM": "max",
+ "agg_sens": "hit06",
+ "hit_threshold_m": 0.06,
+ "same_probe_as_lest": true
+}

@@ -1,0 +1,14 @@
+{
+ "tag": "smoke5",
+ "seeds": [
+  1000,
+  1001,
+  1002,
+  1003,
+  1004
+ ],
+ "A_identical": 5,
+ "R1_identical": 5,
+ "n": 5,
+ "pass": true
+}

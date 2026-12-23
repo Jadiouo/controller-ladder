@@ -1,0 +1,435 @@
+{
+ "note": "Post hoc, descriptive: the estimator x scoring 2x2 of the 800-episode confirmation run (spike19) with candidates and plannings matched (8 candidates / 1 planning, 11 candidates / 4 plannings). pp, [estimate, 95 % low, high]; paired bootstrap of spike19/analyze19.Boot (20000 resamples, rng 19). Recomputed by experiments/spike19/table_from_episodes.py.",
+ "n": 800,
+ "cells": {
+  "FS8": 63.5,
+  "FM8": 70.75,
+  "LS8": 72.0,
+  "LM8_max": 77.625,
+  "LM8_hit06": 76.125,
+  "FS11": 66.625,
+  "FM11": 77.75,
+  "LS11": 78.125,
+  "LM11_max": 81.625,
+  "LM11_hit06": 82.75,
+  "FSx4": 68.875,
+  "FMx4": 76.375
+ },
+ "2x2_paper_mixed(FS8,FM11,LS8,LM11max)": {
+  "level": {
+   "FS": 63.5,
+   "FM": 77.75,
+   "LS": 72.0,
+   "LM": 81.625
+  },
+  "scoring_on_fitted(FM-FS)": [
+   14.25,
+   10.625,
+   18.0
+  ],
+  "scoring_on_learned(LM-LS)": [
+   9.625,
+   6.125,
+   13.125
+  ],
+  "estimator_single(LS-FS)": [
+   8.5,
+   4.125,
+   12.75
+  ],
+  "estimator_multi(LM-FM)": [
+   3.875,
+   0.125,
+   7.625
+  ],
+  "scoring_main": [
+   11.9375,
+   9.3125,
+   14.5625
+  ],
+  "estimator_main": [
+   6.1875,
+   3.0,
+   9.375
+  ],
+  "main_diff(scoring-estimator)": [
+   5.75,
+   1.75,
+   9.875
+  ],
+  "interaction((LM-LS)-(FM-FS))": [
+   -4.625,
+   -9.625,
+   0.5
+  ]
+ },
+ "2x2_c8_LM=max": {
+  "level": {
+   "FS": 63.5,
+   "FM": 70.75,
+   "LS": 72.0,
+   "LM": 77.625
+  },
+  "scoring_on_fitted(FM-FS)": [
+   7.25,
+   3.875,
+   10.75
+  ],
+  "scoring_on_learned(LM-LS)": [
+   5.625,
+   2.375,
+   8.875
+  ],
+  "estimator_single(LS-FS)": [
+   8.5,
+   4.125,
+   12.75
+  ],
+  "estimator_multi(LM-FM)": [
+   6.875,
+   2.875,
+   10.875
+  ],
+  "scoring_main": [
+   6.4375,
+   4.125,
+   8.75
+  ],
+  "estimator_main": [
+   7.6875,
+   4.25,
+   11.0625
+  ],
+  "main_diff(scoring-estimator)": [
+   -1.25,
+   -5.25,
+   2.875
+  ],
+  "interaction((LM-LS)-(FM-FS))": [
+   -1.625,
+   -6.375,
+   3.0
+  ]
+ },
+ "2x2_c8_LM=hit06": {
+  "level": {
+   "FS": 63.5,
+   "FM": 70.75,
+   "LS": 72.0,
+   "LM": 76.125
+  },
+  "scoring_on_fitted(FM-FS)": [
+   7.25,
+   3.875,
+   10.75
+  ],
+  "scoring_on_learned(LM-LS)": [
+   4.125,
+   1.25,
+   7.0
+  ],
+  "estimator_single(LS-FS)": [
+   8.5,
+   4.125,
+   12.75
+  ],
+  "estimator_multi(LM-FM)": [
+   5.375,
+   1.375,
+   9.375
+  ],
+  "scoring_main": [
+   5.6875,
+   3.4375,
+   7.9375
+  ],
+  "estimator_main": [
+   6.9375,
+   3.4375,
+   10.375
+  ],
+  "main_diff(scoring-estimator)": [
+   -1.25,
+   -5.25,
+   2.875
+  ],
+  "interaction((LM-LS)-(FM-FS))": [
+   -3.125,
+   -7.75,
+   1.375
+  ]
+ },
+ "2x2_c11_LM=max": {
+  "level": {
+   "FS": 66.625,
+   "FM": 77.75,
+   "LS": 78.125,
+   "LM": 81.625
+  },
+  "scoring_on_fitted(FM-FS)": [
+   11.125,
+   7.75,
+   14.5
+  ],
+  "scoring_on_learned(LM-LS)": [
+   3.5,
+   0.625,
+   6.375
+  ],
+  "estimator_single(LS-FS)": [
+   11.5,
+   7.25,
+   15.628125
+  ],
+  "estimator_multi(LM-FM)": [
+   3.875,
+   0.125,
+   7.625
+  ],
+  "scoring_main": [
+   7.3125,
+   5.125,
+   9.5625
+  ],
+  "estimator_main": [
+   7.6875,
+   4.375,
+   11.0
+  ],
+  "main_diff(scoring-estimator)": [
+   -0.375,
+   -4.25,
+   3.5
+  ],
+  "interaction((LM-LS)-(FM-FS))": [
+   -7.625,
+   -12.125,
+   -3.125
+  ]
+ },
+ "2x2_c11_LM=hit06": {
+  "level": {
+   "FS": 66.625,
+   "FM": 77.75,
+   "LS": 78.125,
+   "LM": 82.75
+  },
+  "scoring_on_fitted(FM-FS)": [
+   11.125,
+   7.75,
+   14.5
+  ],
+  "scoring_on_learned(LM-LS)": [
+   4.625,
+   1.75,
+   7.378125
+  ],
+  "estimator_single(LS-FS)": [
+   11.5,
+   7.25,
+   15.628125
+  ],
+  "estimator_multi(LM-FM)": [
+   5.0,
+   1.125,
+   8.875
+  ],
+  "scoring_main": [
+   7.875,
+   5.6875,
+   10.0625
+  ],
+  "estimator_main": [
+   8.25,
+   4.9375,
+   11.625
+  ],
+  "main_diff(scoring-estimator)": [
+   -0.375,
+   -4.25,
+   3.5
+  ],
+  "interaction((LM-LS)-(FM-FS))": [
+   -6.5,
+   -11.0,
+   -2.0
+  ]
+ },
+ "2x2_c11_fitted_control_FSx4(FSx4,FM11,LS11,LM11max)": {
+  "level": {
+   "FS": 68.875,
+   "FM": 77.75,
+   "LS": 78.125,
+   "LM": 81.625
+  },
+  "scoring_on_fitted(FM-FS)": [
+   8.875,
+   5.0,
+   12.75
+  ],
+  "scoring_on_learned(LM-LS)": [
+   3.5,
+   0.625,
+   6.375
+  ],
+  "estimator_single(LS-FS)": [
+   9.25,
+   5.125,
+   13.5
+  ],
+  "estimator_multi(LM-FM)": [
+   3.875,
+   0.125,
+   7.625
+  ],
+  "scoring_main": [
+   6.1875,
+   3.8125,
+   8.5625
+  ],
+  "estimator_main": [
+   6.5625,
+   3.4375,
+   9.6875
+  ],
+  "main_diff(scoring-estimator)": [
+   -0.375,
+   -4.25,
+   3.5
+  ],
+  "interaction((LM-LS)-(FM-FS))": [
+   -5.375,
+   -10.375,
+   -0.5
+  ]
+ },
+ "2x2_c11_fitted_clean_pair(FSx4,FMx4,LS11,LM11max)": {
+  "level": {
+   "FS": 68.875,
+   "FM": 76.375,
+   "LS": 78.125,
+   "LM": 81.625
+  },
+  "scoring_on_fitted(FM-FS)": [
+   7.5,
+   3.875,
+   11.125
+  ],
+  "scoring_on_learned(LM-LS)": [
+   3.5,
+   0.625,
+   6.375
+  ],
+  "estimator_single(LS-FS)": [
+   9.25,
+   5.125,
+   13.5
+  ],
+  "estimator_multi(LM-FM)": [
+   5.25,
+   1.375,
+   9.125
+  ],
+  "scoring_main": [
+   5.5,
+   3.1875,
+   7.8125
+  ],
+  "estimator_main": [
+   7.25,
+   4.0,
+   10.5625
+  ],
+  "main_diff(scoring-estimator)": [
+   -1.75,
+   -5.875,
+   2.25
+  ],
+  "interaction((LM-LS)-(FM-FS))": [
+   -4.0,
+   -8.628125,
+   0.625
+  ]
+ },
+ "planning_only": {
+  "fitted: FS11-FS8 (3 extra candidates = the 3 Laplace members own plannings, centre score)": [
+   3.125,
+   0.625,
+   5.625
+  ],
+  "learned: LS11-LS8 (3 extra = the 3 nets own plannings, centre score)": [
+   6.125,
+   3.25,
+   9.0
+  ],
+  "fitted: FSx4-FS8 (3 extra plannings of the SAME centre model, other CMA seeds)": [
+   5.375,
+   1.625,
+   9.0
+  ],
+  "fitted: FS11-FSx4 (member-model candidates vs same-model candidates, both centre-scored)": [
+   -2.25,
+   -6.0,
+   1.625
+  ]
+ },
+ "vs_FSx4": {
+  "FM11-FSx4": [
+   8.875,
+   5.0,
+   12.75
+  ],
+  "FMx4-FSx4 (same 11 candidates, scoring only)": [
+   7.5,
+   3.875,
+   11.125
+  ],
+  "FM11-FMx4 (candidate source only, both FM-scored)": [
+   1.375,
+   -1.75,
+   4.625
+  ],
+  "LS8-FSx4": [
+   3.125,
+   -1.25,
+   7.5
+  ],
+  "LS11-FSx4": [
+   9.25,
+   5.125,
+   13.5
+  ],
+  "LM11max-FSx4": [
+   12.75,
+   8.75,
+   16.75
+  ],
+  "LM11hit06-FSx4": [
+   13.875,
+   10.0,
+   17.75
+  ],
+  "LM8max-FSx4": [
+   8.75,
+   4.625,
+   13.0
+  ]
+ },
+ "same_pool_FM_minus_LS": {
+  "FM8-LS8": [
+   -1.25,
+   -5.25,
+   2.875
+  ],
+  "FM11-LS11": [
+   -0.375,
+   -4.25,
+   3.5
+  ],
+  "FM11-LS8 (the paper P16 contrast)": [
+   5.75,
+   1.75,
+   9.875
+  ]
+ }
+}

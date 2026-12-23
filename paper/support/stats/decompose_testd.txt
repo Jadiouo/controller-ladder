@@ -1,0 +1,84 @@
+point {'R0': 66.4, 'R1': 84.4, 'L_ens': 70.8, 'B': 82.6, 'C_ens': 77.0, 'R0_c11_centre_LAP': 70.0}
+pool pp +3.6
+pool pp: [+0.40, +6.80]
+score pp +7.0
+score pp: [+2.80, +11.20]
+pool frac x100: [+2.22, +37.65]
+score frac x100: [+17.05, +62.16]
+rule on learned, B-L_ens: [+7.40, +16.20]
+rule without estimator vs estimator without rule, C_ens-L_ens: [+1.00, +11.20]
+L_ens-R0: [-1.20, +10.00]
+B-C_ens: [+0.60, +10.60]
+interaction (B-L_ens)-(C_ens-R0): [-5.60, +8.00]
+R1-C_ens: [+2.80, +12.00]
+B > C_ens 94 C_ens > B 66
+C_ens > R0 106 R0 > C_ens 53
+.scratch/s15c/B_hold.pkl n 500 base 0.71 per-cand [0.514 0.516 0.472 0.502 0.522 0.488 0.52  0.454 0.706 0.684 0.726]
+ random c8 0.498 random c11 0.555 best c8 0.992 best c11 1.0 corr 0.057
+.scratch/s15d/D_LAP_hold.pkl n 500 base 0.692 per-cand [0.492 0.502 0.492 0.492 0.5   0.486 0.486 0.478 0.626 0.612 0.602]
+ random c8 0.491 random c11 0.524 best c8 0.998 best c11 1.0 corr 0.049
+--- shares of the lead B-R0 (TEST-D, paired bootstrap, seed 1, 20000 resamples) ---
+share C_ens-R0 over B-R0 [2.5, 50, 97.5] [0.39, 0.65, 0.95]
+share B-L_ens over B-R0 (other order) [2.5, 50, 97.5] [0.46, 0.73, 1.1]
+share B-C_ens over B-R0 [2.5, 50, 97.5] [0.05, 0.35, 0.61]
+share L_ens-R0 over B-R0 [2.5, 50, 97.5] [-0.1, 0.27, 0.54]
+interaction 90% CI (5, 95) [-4.4, 7.0]
+--- HOLD (n=500) ---
+ interaction (B-L)-(C-R0) (5.2, [-1.2, 11.8]) shares C-R0 / B-L over B-R0 0.6 0.9
+ C-ens side, candidates first: cands +4.4 scoring +6.0 ; scoring first: scoring +6.6 cands +3.8
+ ceiling (best executed candidate) c8 B/C-ens 0.992 0.998 ; c11 1.000 1.000
+--- NEW704 (n=200) ---
+ interaction (B-L)-(C-R0) (-1.0, [-10.5, 9.0]) shares C-R0 / B-L over B-R0 0.79 0.74
+ C-ens side, candidates first: cands +6.0 scoring +9.5 ; scoring first: scoring +6.0 cands +9.5
+ ceiling (best executed candidate) c8 B/C-ens 0.990 0.985 ; c11 1.000 1.000
+--- TEST-D (n=500) ---
+ interaction (B-L)-(C-R0) (1.2, [-5.6, 8.0]) shares C-R0 / B-L over B-R0 0.65 0.73
+ C-ens side, candidates first: cands +3.6 scoring +7.0 ; scoring first: scoring +7.4 cands +3.2
+ ceiling (best executed candidate) c8 B/C-ens 0.996 0.986 ; c11 0.998 0.998
+ independent-coin ceiling, 8 candidates at 0.5: 0.9961
+ mean success of candidates 9-11, B / C-ens side: [0.682, 0.744, 0.67] [0.588, 0.58, 0.588]
+ independent ceiling, 11 candidates at their observed rates (B side): 0.99990
+ same aggregator B-C-ens, 11 candidates, 4 plants: mean (5.0, [0.2, 10.0])
+ same aggregator B-C-ens, 11 candidates, 4 plants: cmean (4.8, [0.0, 9.6])
+ same aggregator B-C-ens, 11 candidates, 4 plants: hit04 (6.6, [1.6, 11.6])
+ same aggregator B-C-ens, 11 candidates, 4 plants: hit06 (5.0, [0.2, 10.0])
+ same aggregator B-C-ens, 11 candidates, 4 plants: max (4.2, [-0.6, 9.0])
+=== argument-rewrite additions: spread, coverage, scoring gain, consistency, grid, re-runs ===
+--- (1) log-damping: centre error, member spread, coverage ---
+ HOLD learned: centre RMS error 0.318, spread (RMS of per-episode SD, ddof=1) 0.069, mean of per-episode SD 0.058, spread/error 0.22, coverage by 4 plants 16.8%, n=500
+ HOLD Laplace: centre RMS error 0.693, spread (RMS of per-episode SD, ddof=1) 0.543, mean of per-episode SD 0.450, spread/error 0.78, coverage by 4 plants 52.6%, n=500
+ HOLD width ratio Laplace/learned: RMS-SD 7.9, mean-SD 7.8
+ NEW704 learned: centre RMS error 0.313, spread (RMS of per-episode SD, ddof=1) 0.066, mean of per-episode SD 0.057, spread/error 0.21, coverage by 4 plants 15.5%, n=200
+ NEW704 Laplace: centre RMS error 0.740, spread (RMS of per-episode SD, ddof=1) 0.564, mean of per-episode SD 0.461, spread/error 0.76, coverage by 4 plants 53.0%, n=200
+ NEW704 width ratio Laplace/learned: RMS-SD 8.5, mean-SD 8.1
+ TEST-D learned: centre RMS error 0.333, spread (RMS of per-episode SD, ddof=1) 0.068, mean of per-episode SD 0.058, spread/error 0.21, coverage by 4 plants 15.4%, n=500
+ TEST-D Laplace: centre RMS error 0.761, spread (RMS of per-episode SD, ddof=1) 0.586, mean of per-episode SD 0.476, spread/error 0.77, coverage by 4 plants 51.2%, n=500
+ TEST-D width ratio Laplace/learned: RMS-SD 8.6, mean-SD 8.3
+--- (2) scoring-only gain, 8 candidates, worst-case aggregator, centre+3 members vs centre alone ---
+ TEST-D (n=500): B side (7.8, [4.0, 11.8]) ; C-ens side (7.6, [3.0, 12.2]) ; difference of gains (0.2, [-6.2, 6.4])
+ HOLD (n=500): B side (7.0, [3.0, 11.0]) ; C-ens side (4.2, [-0.2, 8.6]) ; difference of gains (2.8, [-3.2, 9.0])
+ NEW704 (n=200): B side (6.0, [-0.5, 12.5]) ; C-ens side (8.5, [1.0, 16.0]) ; difference of gains (-2.5, [-12.5, 7.5])
+--- (3) scoring consistency across the 4 plants, first 8 candidates ---
+ TEST-D: learned: median over (episode, candidate) of SD across plants 0.031 m, mean Spearman centre-vs-member 0.54, hit06 agreement centre-vs-member 76.3% ; Laplace: median over (episode, candidate) of SD across plants 0.062 m, mean Spearman centre-vs-member 0.30, hit06 agreement centre-vs-member 64.5%
+ HOLD: learned: median over (episode, candidate) of SD across plants 0.032 m, mean Spearman centre-vs-member 0.55, hit06 agreement centre-vs-member 76.2% ; Laplace: median over (episode, candidate) of SD across plants 0.062 m, mean Spearman centre-vs-member 0.33, hit06 agreement centre-vs-member 66.0%
+ NEW704: learned: median over (episode, candidate) of SD across plants 0.033 m, mean Spearman centre-vs-member 0.52, hit06 agreement centre-vs-member 76.2% ; Laplace: median over (episode, candidate) of SD across plants 0.065 m, mean Spearman centre-vs-member 0.32, hit06 agreement centre-vs-member 65.4%
+--- (4) same-rule B minus C-ens grid (paired, TEST-D; pool x members x aggregator) ---
+ c8 centre only (mean): B-C-ens (4.4, [-1.2, 10.0])
+ c8 centre+3 members, mean: B-C-ens (5.2, [0.2, 10.4])
+ c8 centre+3 members, cmean: B-C-ens (4.2, [-0.8, 9.4])
+ c8 centre+3 members, hit04: B-C-ens (4.6, [-0.6, 10.0])
+ c8 centre+3 members, hit06: B-C-ens (3.8, [-1.4, 9.0])
+ c8 centre+3 members, max: B-C-ens (4.6, [-0.4, 9.8])
+ c11 centre only (mean): B-C-ens (6.4, [1.2, 11.4])
+ c11 centre+3 members, mean: B-C-ens (5.0, [0.2, 10.0])
+ c11 centre+3 members, cmean: B-C-ens (4.8, [0.0, 9.6])
+ c11 centre+3 members, hit04: B-C-ens (6.6, [1.6, 11.6])
+ c11 centre+3 members, hit06: B-C-ens (5.0, [0.2, 10.0])
+ c11 centre+3 members, max: B-C-ens (4.2, [-0.6, 9.0])
+--- (5) re-runs of identical networks on HOLD (paired, 500 episodes) ---
+ L-est-full network 0: first run minus float-rounding re-run: (1.4, [-3.6, 6.4])  flips 76+83=159/500
+ L-est-full network 1: first run minus float-rounding re-run: (3.6, [-1.2, 8.4])  flips 68+86=154/500
+ L-est-full network 2: first run minus float-rounding re-run: (0.6, [-4.6, 5.8])  flips 83+86=169/500
+ L-ens, earlier ens_dec4 run minus the stored B-pipeline base candidate: (3.0, [-2.0, 8.0])  flips 159/500; means 71.0 74.0
+ TEST-D B vs C-ens: discordant 160/500, phi 0.01
+ TEST-D C-ens vs R0 discordant 159, B vs R0 187, L-ens vs R0 208
